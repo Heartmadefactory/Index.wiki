@@ -1,11 +1,3 @@
-
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>Heartmadefactory-心造</title>
-</head>
-<body>
 <img src="http://image.uiyi.cn/heart/002.gif" alt="" width="1920" height="1080" usemap="#Map"/>
 <map name="Map">
   <area shape="rect" coords="652,285,1273,713" href="https://mp.weixin.qq.com/s/6d_ZR5o2TVgS7EWKt4ZRMA">
@@ -25,5 +17,3 @@
   <area shape="rect" coords="972,739,1262,977" href="https://app.bjtitle.com/8816/newshow.php?newsid=5323255&mood=wx&typeid=9&ntype=0&from=singlemessage&isappinstalled=0">
   <area shape="rect" coords="1293,738,1581,976" href="http://3g.163.com/dy/article/EFNIMG6C05188NOU.html">
 </map>
-</body>
-</html>
